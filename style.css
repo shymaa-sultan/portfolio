@@ -1,0 +1,60 @@
+@layer base{
+  * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'poppins', sans-serif;
+}
+header div {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  align-items: center;
+  border-bottom: 1px solid #c7e2f2;
+}
+header nav {
+  display: flex;
+  gap: 50px;
+  
+}
+header nav a{
+  text-decoration: none;
+  color: black;
+}
+header nav a:hover{
+  color: #0578b7;
+  transition: color 0.3s;
+}
+.btn{
+  background-color: #0578b7;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 8px;
+}
+}
+h1{
+  font-weight: 700;
+  line-height: 1.2;
+  font-weight: bold;
+
+}
+section{
+  padding: 96px 120px ;
+}
+h2{
+  font-weight: 900;
+  font-size: 30px;
+}
+@layer base{
+
+  p{
+    color: #3d5d7d;
+  }
+}
+h3{
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.4;
+}
