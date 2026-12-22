@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>portfolio</title>
     <link rel="stylesheet" href="style.css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link
@@ -18,14 +18,20 @@
   <body>
     <header>
       <div>
-        <img src="images/logo.png" alt="" />
+        <div class="py-2 flex gap-4 border-b-0">
+          <span class="w-9 h-9 text-[#ffffff] rounded-lg p-1 bg-[#0578b7]"
+            >S</span
+          >
+          <h1 class="text-xl">Shaymaa Sultan</h1>
+        </div>
         <nav>
           <a href="#">Home</a>
           <a href="#">Services</a>
           <a href="#">Projects</a>
           <a href="#">Contact</a>
         </nav>
-        <button class="btn">Contact Me</button>
+        <a class="btn" href="#contact">Contact Me</a>
+        <!-- <button class="btn">Contact Me</button> -->
       </div>
     </header>
     <section class="flex flex-wrap justify-around bg-[#f4fbff]">
@@ -36,9 +42,9 @@
           <span class="w-2 h-2 rounded-full bg-[#0578b7]"></span>Frontend
           Developer
         </div>
-        <h1 class="text-6xl">
-          Hi I'm <span class="text-[#0578b7]">Lina Haddad</span>. <br />I build
-          simple and <br />
+        <h1 class="text-6xl font-bold">
+          Hi I'm <br /><span class="text-[#0578b7]">Shaymaa Sultan</span>.
+          <br />I build simple and <br />
           beautiful website.
         </h1>
         <p class="mt-7 mb-7">
@@ -46,16 +52,26 @@
           loads fast, looks great and is easy to use.
         </p>
         <div class="flex items-center gap-3">
-          <button
+          <a
             class="rounded-lg border-[#0578b7] border-2 text-white px-8 py-3 bg-[#0578b7]"
+            href="#work"
           >
             View My Work &#x2794;
-          </button>
-          <button
+          </a>
+          <!-- <button class="rounded-lg border-[#0578b7] border-2 text-white px-8 py-3 bg-[#0578b7]">
+             View My Work &#x2794;
+          </button> -->
+          <a
             class="rounded-lg border-[#0578b7] border-2 text-[#0578b7] px-8 py-3 bg-[#ffffff]"
+            href="#"
+            download=""
           >
+            Download CV <i class="fa-solid fa-download"></i
+          ></a>
+          <!-- <button
+            class="rounded-lg border-[#0578b7] border-2 text-[#0578b7] px-8 py-3 bg-[#ffffff]">
             Download CV <i class="fa-solid fa-download"></i>
-          </button>
+          </button> -->
         </div>
         <div class="flex items-center gap-8 py-8">
           <div>
@@ -78,7 +94,7 @@
     </section>
     <section class="h-[574px]">
       <div class="text-center pb-10">
-        <h2>What I Do</h2>
+        <h2 class="py-5">What I Do</h2>
         <p>
           simple Services that help you get online with a website you will love.
         </p>
@@ -113,12 +129,18 @@
     </section>
     <section class="h-[755px] bg-[#f4fbff]">
       <div class="flex justify-between mx-15">
-        <h2>My Recent Projects</h2>
-        <button
+        <h2 id="work">My Recent Projects</h2>
+        <a
+          class="rounded-lg border-[#0578b7] border-2 text-[#0578b7] px-8 py-3 h-14 mt-5 bg-[#ffffff]"
+          href="#project"
+        >
+          see all projects &#8594;
+        </a>
+        <!-- <button
           class="rounded-lg border-[#0578b7] border-2 text-[#0578b7] px-8 py-3 bg-[#ffffff]"
         >
-          see all Projects &#8594;
-        </button>
+          see all projects &#8594;
+        </button> -->
       </div>
       <div class="flex flex-wrap justify-evenly">
         <div class="py-10">
@@ -141,9 +163,12 @@
                 </button>
               </div>
               <div>
-                <button class="py-3 text-[#0578b7]">
+                <a id="project" class="py-3 text-[#0578b7]" href="">
                   view project &#8594;
-                </button>
+                </a>
+                <!-- <button class="py-3 text-[#0578b7]">
+                  view project &#8594;
+                </button> -->
               </div>
             </div>
           </div>
@@ -171,9 +196,12 @@
                 </button>
               </div>
               <div>
-                <button class="py-3 text-[#0578b7]">
+                <a id="project" class="py-3 text-[#0578b7]" href="">
                   view project &#8594;
-                </button>
+                </a>
+                <!-- <button class="py-3 text-[#0578b7]">
+                  view project &#8594;
+                </button> -->
               </div>
             </div>
           </div>
@@ -198,17 +226,20 @@
                 </button>
               </div>
               <div>
-                <button class="py-3 text-[#0578b7]">
+                <a id="project" class="py-3 text-[#0578b7]" href="">
                   view project &#8594;
-                </button>
+                </a>
+                <!-- <button class="py-3 text-[#0578b7]">
+                  view project &#8594;
+                </button> -->
               </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <footer class="w-full h-full bg-[#02112c]">
-      <div class="flex flex-wrap justify-between  py-20 px-40">
+    <footer class="w-full bg-[#02112c]">
+      <div class="flex flex-wrap justify-between items-center pt-20 px-40">
         <div>
           <h1 class="text-[45px] leading-[1.25] -tracking-[0.5px] text-white">
             Have a project in mind?
@@ -219,6 +250,7 @@
         </div>
         <div class="mt-[30px]">
           <a
+            id="contact"
             class="bg-[#ffffff] py-[14px] px-[28px] rounded-lg"
             href="mailto:s.sultan@devmmnd.com"
           >
@@ -226,27 +258,48 @@
             s.sultan@devmmnd.com</a
           >
         </div>
-        <pre class="pt-15 text-[#1b3f73]">_____________________________________________________________________________________________________________________________________________</pre>
+        <pre class="pt-10 text-[#1b3f73]">
+_____________________________________________________________________________________________________________________________________________</pre
+        >
       </div>
-      <div>
+      <div class="pt-15"> 
         <div class="flex justify-around">
-          <img class="text-white pl-10" src="images/logo1.png" alt="" />
+          <div class="px-5 flex gap-3 border-b-0">
+            <span
+              class="w-9 h-9 text-[#ffffff] rounded-lg p-2 px-3 bg-[#0578b7]"
+              >S</span
+            >
+            <h1 class="text-xl text-[#ffffff] p-1">Shaymaa Sultan</h1>
+          </div>
+
           <nav class="flex gap-8 text-[#9fc4e6]">
             <a class="text-[#9fc4e6]" href="#">Home</a>
             <a class="text-[#9fc4e6]" href="#">Services</a>
             <a class="text-[#9fc4e6]" href="#">Projects</a>
             <a class="text-[#9fc4e6]" href="#">Contact</a>
           </nav>
-          <div class="flex gap-3 text-5xl text-[#ffffff]">
-            <a href="https://GitHub.com"><i class="fa-brands fa-github"></i></a>
-            <a href="www.Linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="www.instagram.com"><i class="fa-brands fa-square-instagram"></i></a>
+          <div class="flex items-center gap-5 text-2xl ">
+            <a href="https://GitHub.com">
+              <div class="border border-[#02112C] rounded-full w-8 h-8  pl-3 ">
+                <i class="fa-brands fa-github border border-[#9FC4E6] rounded-full w-10 h-10 p-2 text-[#ffffff]"></i>
+              </div>
+              </a>
+              <a href="www.Linkedin.com">
+                  <div class="border border-[#02112C] rounded-full w-8 h-8 ">
+                  <i class="fa-brands fa-linkedin-in border border-[#9FC4E6] rounded-full w-10 h-10 p-2 text-[#ffffff] "></i>
+                </a>
+              </div>
+            <a href="www.instagram.com">
+              <div class="border border-[#02112C] rounded-full w-8 h-8 ">
+                <i class="fa-brands fa-instagram border border-[#9FC4E6] rounded-full w-10 h-10 p-2 text-[#ffffff]"></i>
+              </div>
+              </a>
           </div>
         </div>
       </div>
-      <p class="text-[#9fc4e6] text-sm py-10 ml-45">
-        &copy; 2026 Lina Haddad. All rights reserved.
+      <p class="text-[#9fc4e6] text-sm pt-15 pb68 ml-40">
+        &copy; 2026 Shaymaa Sultan. All rights reserved.
       </p>
-    </footer>
+    </footer> 
   </body>
 </html>
